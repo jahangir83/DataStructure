@@ -7,6 +7,7 @@ node.val     # value of the node
 """
 
 
+import utils.session
 class NodePrintData:
     def __init__(self, lines: list, root_position, root_len):
         self.lines = lines
